@@ -52,6 +52,11 @@ Host azariel
 Host fortuna
 	Hostname 192.168.0.204
 
+Host fata
+	Hostname 192.168.0.209
+
+Host zora
+	Hostname 192.168.0.210
 
 # Core de1
 Host de-avatar
