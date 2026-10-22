@@ -12,4 +12,4 @@ add_to_path() {
 }
 
 # Golang binary
-add_to_path "$HOME/go/go1.27/bin"
+add_to_path "$HOME/go/go1.27.3/bin"
