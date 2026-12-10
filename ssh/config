@@ -12,7 +12,7 @@ Host github-work
 	IdentitiesOnly yes
 
 # Iprom hosts
-Host 192.168.0.* 192.168.249.* de-* *.iprom.si docker9 avatar ragnarok leviathan komodo erebus molok azariel fortuna gitlab mammoth badger deploy epithal sigil impel admina adminb udba udbb
+Host 192.168.0.* 192.168.249.* de-* *.iprom.si docker9 avatar ragnarok leviathan komodo erebus molok azariel fortuna gitlab mammoth badger deploy epithal sigil impel admina adminb percona1 udba udbb
 	User gasper
 	IdentityFile ~/.ssh/iprom
 	IdentitiesOnly yes
@@ -83,6 +83,9 @@ Host admina
 
 Host adminb
 	Hostname 192.168.0.182
+
+Host percona1
+	Hostname 192.168.0.172
 
 # Redis
 Host udba
